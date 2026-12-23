@@ -1,0 +1,28 @@
+# Données de la compétition (à télécharger depuis Kaggle — voir data/README.md)
+data/*
+!data/README.md
+
+# Artefacts d'exécution des kernels (OOF, prédictions test, soumissions)
+out-*/
+pub/
+*.npy
+*.parquet
+submission*.csv
+
+# Modèles entraînés
+*.pkl
+*.joblib
+*.cbm
+
+# Artefacts CatBoost / TensorBoard
+catboost_info/
+*.tfevents*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Divers
+*.zip
+.env

@@ -1,0 +1,60 @@
+[{"stream_name":"stderr","time":7.341882825,"data":"/usr/local/lib/python3.12/dist-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.342086508,"data":"  validate(nb)\n"}
+,{"stream_name":"stderr","time":8.488807607,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.488842711,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.488848172,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.488852701999999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.249735654,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.249789857,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.249795931,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.249799059,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.941142086,"data":"train/test: 668665 286571\n"}
+,{"stream_name":"stdout","time":21.786164369,"data":"28 membres charges\n"}
+,{"stream_name":"stdout","time":27.098700359,"data":"[dedup] naji_Pure LGBM_V6 ~= naji_Pure LGBM_V3\n"}
+,{"stream_name":"stdout","time":27.821225578,"data":"27 membres apres dedup: ['golem_a', 'golem_a_lgbm', 'golem_b', 'golem_b_lgbm_deep', 'golem_c', 'golem_c_xgb', 'golem_d', 'golem_d_catboost', 'golem_e', 'golem_e_histgb', 'golem_f', 'golem_f_lgbm_te', 'golem_g', 'golem_g_mlp', 'golem_h', 'golem_h_spline_gam', 'golem_i', 'golem_i_extratrees', 'golem_j_logreg', 'naji_Pure LGBM_V1', 'naji_Pure LGBM_V3', 'naji_Pure LGBM_V5', 'naji_Sergey_LGBM', 'naji_XGBoost_Triple_TE_10folds', 'naji_XGBoost_Triple_TE_5folds', 'ours_v1', 'ours_v2']\n"}
+,{"stream_name":"stdout","time":29.001562214,"data":"  golem_a                            AUC 0.943742\n"}
+,{"stream_name":"stdout","time":29.195614504,"data":"  golem_a_lgbm                       AUC 0.941603\n"}
+,{"stream_name":"stdout","time":29.390740313,"data":"  golem_b                            AUC 0.941447\n"}
+,{"stream_name":"stdout","time":29.592547066,"data":"  golem_b_lgbm_deep                  AUC 0.940907\n"}
+,{"stream_name":"stdout","time":29.787176642,"data":"  golem_c                            AUC 0.941177\n"}
+,{"stream_name":"stdout","time":29.979730726,"data":"  golem_c_xgb                        AUC 0.941368\n"}
+,{"stream_name":"stdout","time":30.179308996,"data":"  golem_d                            AUC 0.941612\n"}
+,{"stream_name":"stdout","time":30.375852651,"data":"  golem_d_catboost                   AUC 0.941672\n"}
+,{"stream_name":"stdout","time":30.566820164,"data":"  golem_e                            AUC 0.938387\n"}
+,{"stream_name":"stdout","time":30.759910095,"data":"  golem_e_histgb                     AUC 0.941342\n"}
+,{"stream_name":"stdout","time":30.955018845,"data":"  golem_f                            AUC 0.939176\n"}
+,{"stream_name":"stdout","time":31.149576772,"data":"  golem_f_lgbm_te                    AUC 0.941326\n"}
+,{"stream_name":"stdout","time":31.361230531,"data":"  golem_g                            AUC 0.938105\n"}
+,{"stream_name":"stdout","time":31.555633978,"data":"  golem_g_mlp                        AUC 0.938375\n"}
+,{"stream_name":"stdout","time":31.75033256,"data":"  golem_h                            AUC 0.944507\n"}
+,{"stream_name":"stdout","time":31.944119662,"data":"  golem_h_spline_gam                 AUC 0.939913\n"}
+,{"stream_name":"stdout","time":32.140464349,"data":"  golem_i                            AUC 0.944407\n"}
+,{"stream_name":"stdout","time":32.33435983,"data":"  golem_i_extratrees                 AUC 0.938330\n"}
+,{"stream_name":"stdout","time":32.525913765,"data":"  golem_j_logreg                     AUC 0.938094\n"}
+,{"stream_name":"stdout","time":32.730779213,"data":"  naji_Pure LGBM_V1                  AUC 0.945866\n"}
+,{"stream_name":"stdout","time":32.922540311,"data":"  naji_Pure LGBM_V3                  AUC 0.946064\n"}
+,{"stream_name":"stdout","time":33.119582717,"data":"  naji_Pure LGBM_V5                  AUC 0.946170\n"}
+,{"stream_name":"stdout","time":33.321247777,"data":"  naji_Sergey_LGBM                   AUC 0.945329\n"}
+,{"stream_name":"stdout","time":33.520684052,"data":"  naji_XGBoost_Triple_TE_10folds     AUC 0.946243\n"}
+,{"stream_name":"stdout","time":33.715909088,"data":"  naji_XGBoost_Triple_TE_5folds      AUC 0.946142\n"}
+,{"stream_name":"stdout","time":33.907060216,"data":"  ours_v1                            AUC 0.942010\n"}
+,{"stream_name":"stdout","time":34.102105427,"data":"  ours_v2                            AUC 0.944049\n"}
+,{"stream_name":"stdout","time":58.850587662,"data":"A global C=0.05: AUC 0.946280\n"}
+,{"stream_name":"stdout","time":83.707028769,"data":"A global C=0.5: AUC 0.946277\n"}
+,{"stream_name":"stdout","time":104.772503222,"data":"A global C=5.0: AUC 0.946278\n"}
+,{"stream_name":"stdout","time":131.173545552,"data":"B disag C=0.05: AUC 0.946278\n"}
+,{"stream_name":"stdout","time":156.846549758,"data":"B disag C=0.5: AUC 0.946278\n"}
+,{"stream_name":"stdout","time":182.2968834,"data":"B disag C=5.0: AUC 0.946280\n"}
+,{"stream_name":"stdout","time":182.497196523,"data":"meilleur candidat: ('A global', 0.05) 0.94628\n"}
+,{"stream_name":"stdout","time":188.201242369,"data":"meilleur membre seul: naji_XGBoost_Triple_TE_10folds 0.946243\n"}
+,{"stream_name":"stdout","time":190.688378267,"data":"blend percentile: w_single=0.30 AUC 0.946288\n"}
+,{"stream_name":"stdout","time":197.456570406,"data":"soumission ecrite | OOF CV = 0.946288\n"}
+,{"stream_name":"stderr","time":202.989893109,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":202.989939035,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":203.201376018,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":203.201418369,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":204.00919745,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":204.398914573,"data":"[NbConvertApp] Writing 13056 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":207.54019731,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":208.625999844,"data":"[NbConvertApp] Writing 319107 bytes to __results__.html\n"}
+]

@@ -1,0 +1,73 @@
+[{"stream_name":"stderr","time":8.517492304,"data":"/usr/local/lib/python3.12/dist-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.51758135,"data":"  validate(nb)\n"}
+,{"stream_name":"stderr","time":9.843974881,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.844010575,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.844017377,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.844023522,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.733989773,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.734044184,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.734052763,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.7340619,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.261841598,"data":"train/test: 668665 286571\n"}
+,{"stream_name":"stdout","time":26.372467002,"data":"41 membres charges\n"}
+,{"stream_name":"stdout","time":33.609092607,"data":"[dedup] megayak_B_xgb_on_A_features ~= megayak_A_lgbm_triple_te_digits_3seed\n"}
+,{"stream_name":"stdout","time":34.519587004,"data":"[dedup] megayak_G_realmlp_3seed ~= megayak_G_realmlp_10fold\n"}
+,{"stream_name":"stdout","time":34.670005565,"data":"[dedup] megayak_ensemble ~= megayak_A_lgbm_triple_te_digits_3seed\n"}
+,{"stream_name":"stdout","time":35.363264028,"data":"[dedup] naji_Pure LGBM_V6 ~= naji_Pure LGBM_V3\n"}
+,{"stream_name":"stdout","time":36.988126247,"data":"37 membres apres dedup: ['golem_a', 'golem_a_lgbm', 'golem_b', 'golem_b_lgbm_deep', 'golem_c', 'golem_c_xgb', 'golem_d', 'golem_d_catboost', 'golem_e', 'golem_e_histgb', 'golem_f', 'golem_f_lgbm_te', 'golem_g', 'golem_g_mlp', 'golem_h', 'golem_h_spline_gam', 'golem_i', 'golem_i_extratrees', 'golem_j_logreg', 'medvax_blamerx', 'megayak_A_lgbm_triple_te_digits_3seed', 'megayak_C_no_digits_windows_lift_sm2_30_300', 'megayak_D_no_exact_key_ladder_windows', 'megayak_E_ladder25_250_2500_lift_sm5_50_500', 'megayak_F_exact_rate_as_init_score', 'megayak_G_realmlp_10fold', 'naji_Pure LGBM_V1', 'naji_Pure LGBM_V3', 'naji_Pure LGBM_V5', 'naji_Sergey_LGBM', 'naji_XGBoost_Triple_TE_10folds', 'naji_XGBoost_Triple_TE_5folds', 'optuna_cat_opt', 'optuna_lgbm_opt', 'optuna_xgb_opt', 'ours_v1', 'ours_v2']\n"}
+,{"stream_name":"stdout","time":38.583430781,"data":"  golem_a                                      AUC 0.943742\n"}
+,{"stream_name":"stdout","time":38.785106754,"data":"  golem_a_lgbm                                 AUC 0.941603\n"}
+,{"stream_name":"stdout","time":38.99217332,"data":"  golem_b                                      AUC 0.941447\n"}
+,{"stream_name":"stdout","time":39.19062921,"data":"  golem_b_lgbm_deep                            AUC 0.940907\n"}
+,{"stream_name":"stdout","time":39.393552169,"data":"  golem_c                                      AUC 0.941177\n"}
+,{"stream_name":"stdout","time":39.593323653,"data":"  golem_c_xgb                                  AUC 0.941368\n"}
+,{"stream_name":"stdout","time":39.796642257,"data":"  golem_d                                      AUC 0.941612\n"}
+,{"stream_name":"stdout","time":40.002141006,"data":"  golem_d_catboost                             AUC 0.941672\n"}
+,{"stream_name":"stdout","time":40.208264437,"data":"  golem_e                                      AUC 0.938387\n"}
+,{"stream_name":"stdout","time":40.409543785,"data":"  golem_e_histgb                               AUC 0.941342\n"}
+,{"stream_name":"stdout","time":40.604946548,"data":"  golem_f                                      AUC 0.939176\n"}
+,{"stream_name":"stdout","time":40.804033534,"data":"  golem_f_lgbm_te                              AUC 0.941326\n"}
+,{"stream_name":"stdout","time":41.01137267,"data":"  golem_g                                      AUC 0.938105\n"}
+,{"stream_name":"stdout","time":41.231123897,"data":"  golem_g_mlp                                  AUC 0.938375\n"}
+,{"stream_name":"stdout","time":41.436813924,"data":"  golem_h                                      AUC 0.944507\n"}
+,{"stream_name":"stdout","time":41.648977657,"data":"  golem_h_spline_gam                           AUC 0.939913\n"}
+,{"stream_name":"stdout","time":41.850314119,"data":"  golem_i                                      AUC 0.944407\n"}
+,{"stream_name":"stdout","time":42.052265098,"data":"  golem_i_extratrees                           AUC 0.938330\n"}
+,{"stream_name":"stdout","time":42.254573905,"data":"  golem_j_logreg                               AUC 0.938094\n"}
+,{"stream_name":"stdout","time":42.450871356,"data":"  medvax_blamerx                               AUC 0.946312\n"}
+,{"stream_name":"stdout","time":42.65512624,"data":"  megayak_A_lgbm_triple_te_digits_3seed        AUC 0.946281\n"}
+,{"stream_name":"stdout","time":42.84147631,"data":"  megayak_C_no_digits_windows_lift_sm2_30_300  AUC 0.946223\n"}
+,{"stream_name":"stdout","time":43.027344975,"data":"  megayak_D_no_exact_key_ladder_windows        AUC 0.946077\n"}
+,{"stream_name":"stdout","time":43.209054317,"data":"  megayak_E_ladder25_250_2500_lift_sm5_50_500  AUC 0.946230\n"}
+,{"stream_name":"stdout","time":43.390353203,"data":"  megayak_F_exact_rate_as_init_score           AUC 0.946134\n"}
+,{"stream_name":"stdout","time":43.575999625,"data":"  megayak_G_realmlp_10fold                     AUC 0.946139\n"}
+,{"stream_name":"stdout","time":43.775693104,"data":"  naji_Pure LGBM_V1                            AUC 0.945866\n"}
+,{"stream_name":"stdout","time":43.977363753,"data":"  naji_Pure LGBM_V3                            AUC 0.946064\n"}
+,{"stream_name":"stdout","time":44.181907489,"data":"  naji_Pure LGBM_V5                            AUC 0.946170\n"}
+,{"stream_name":"stdout","time":44.382106391,"data":"  naji_Sergey_LGBM                             AUC 0.945329\n"}
+,{"stream_name":"stdout","time":44.582674347,"data":"  naji_XGBoost_Triple_TE_10folds               AUC 0.946243\n"}
+,{"stream_name":"stdout","time":44.782435932,"data":"  naji_XGBoost_Triple_TE_5folds                AUC 0.946142\n"}
+,{"stream_name":"stdout","time":44.984435691,"data":"  optuna_cat_opt                               AUC 0.944009\n"}
+,{"stream_name":"stdout","time":45.181815608,"data":"  optuna_lgbm_opt                              AUC 0.944220\n"}
+,{"stream_name":"stdout","time":45.382522254,"data":"  optuna_xgb_opt                               AUC 0.944284\n"}
+,{"stream_name":"stdout","time":45.584214039,"data":"  ours_v1                                      AUC 0.942010\n"}
+,{"stream_name":"stdout","time":45.78693217,"data":"  ours_v2                                      AUC 0.944049\n"}
+,{"stream_name":"stdout","time":78.143917773,"data":"A global C=0.05: AUC 0.946388\n"}
+,{"stream_name":"stdout","time":107.651839114,"data":"A global C=0.5: AUC 0.946388\n"}
+,{"stream_name":"stdout","time":133.480262266,"data":"A global C=5.0: AUC 0.946383\n"}
+,{"stream_name":"stdout","time":156.090564888,"data":"B disag C=0.05: AUC 0.946388\n"}
+,{"stream_name":"stdout","time":181.063647069,"data":"B disag C=0.5: AUC 0.946385\n"}
+,{"stream_name":"stdout","time":205.599672461,"data":"B disag C=5.0: AUC 0.946388\n"}
+,{"stream_name":"stdout","time":205.799173417,"data":"meilleur candidat: ('B disag', 0.05) 0.946388\n"}
+,{"stream_name":"stdout","time":213.364459745,"data":"meilleur membre seul: medvax_blamerx 0.946312\n"}
+,{"stream_name":"stdout","time":215.811788904,"data":"blend percentile: w_single=0.15 AUC 0.946391\n"}
+,{"stream_name":"stdout","time":223.17413391,"data":"soumission ecrite | OOF CV = 0.946391\n"}
+,{"stream_name":"stderr","time":228.786485311,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":228.78654428,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":228.993663843,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":228.993696736,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":229.907002185,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":230.296090323,"data":"[NbConvertApp] Writing 16560 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":233.685208978,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":234.832121148,"data":"[NbConvertApp] Writing 330795 bytes to __results__.html\n"}
+]

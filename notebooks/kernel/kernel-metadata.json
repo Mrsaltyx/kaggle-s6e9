@@ -1,0 +1,17 @@
+{
+  "id": "mrsaltyx/s6e9-ev-baseline-gpu",
+  "title": "S6E9 EV Baseline GPU",
+  "code_file": "s6e9-baseline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e9"
+  ],
+  "kernel_sources": [],
+  "category_ids": []
+}

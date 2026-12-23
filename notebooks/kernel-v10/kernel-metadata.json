@@ -1,0 +1,31 @@
+{
+  "id": "mrsaltyx/s6e9-v10-stack-final-v3",
+  "title": "s6e9-v10-stack-final-v3",
+  "code_file": "s6e9-v10-stack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "dariushafshar/s6e9-golem-oof-library",
+    "najiama/s6e9-oof",
+    "megayak/s6e9-six-feature-views-oof-library",
+    "medvax/s6e9-medvax-blamerx-oof-predictions",
+    "tamerlanomralinov/s6e9-complete-oof-npy-hirge"
+  ],
+  "competition_sources": [
+    "playground-series-s6e9"
+  ],
+  "kernel_sources": [
+    "mrsaltyx/s6e9-ev-baseline-gpu",
+    "mrsaltyx/s6e9-v2-xgb-enrichi",
+    "mrsaltyx/s6e9-v4-optuna-members",
+    "mrsaltyx/s6e9-v7-fingerprint-members",
+    "heuljax/kps6e09-generator-aware-ridge-logistic-regression",
+    "heuljax/kps6e09-xgb-sample",
+    "goodpjw2008/s6e9-lr-margin-gbdt-oof-stack-lb-0-94675"
+  ],
+  "category_ids": []
+}

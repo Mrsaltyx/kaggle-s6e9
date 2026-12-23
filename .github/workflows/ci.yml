@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer nbformat
+        run: pip install nbformat
+
+      # Validation syntaxique uniquement : les notebooks requièrent les données
+      # Kaggle (/kaggle/input/...) et ne sont pas exécutés en CI.
+      - name: Valider les notebooks (nbformat) et les kernel-metadata.json
+        run: python scripts/validate_notebooks.py
+
+      - name: Vérifier la syntaxe des sources Python
+        run: python -m compileall -q src scripts
+
+      - name: Vérifier qu'aucun fichier > 50 Mo n'est suivi
+        run: |
+          big=$(git ls-files -z | xargs -0 -I{} sh -c 'test -f "{}" && test $(stat -c%s "{}") -gt 52428800 && echo "{}"' || true)
+          if [ -n "$big" ]; then echo "Fichiers > 50 Mo suivis par git:"; echo "$big"; exit 1; fi

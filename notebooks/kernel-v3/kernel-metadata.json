@@ -1,0 +1,23 @@
+{
+  "id": "mrsaltyx/s6e9-v3-meta-stack",
+  "title": "S6E9 v3 Meta Stack",
+  "code_file": "s6e9-v3-stack.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "dariushafshar/s6e9-golem-oof-library",
+    "najiama/s6e9-oof"
+  ],
+  "competition_sources": [
+    "playground-series-s6e9"
+  ],
+  "kernel_sources": [
+    "mrsaltyx/s6e9-ev-baseline-gpu",
+    "mrsaltyx/s6e9-v2-xgb-enrichi"
+  ],
+  "category_ids": []
+}

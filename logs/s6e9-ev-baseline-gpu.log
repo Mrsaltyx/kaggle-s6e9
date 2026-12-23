@@ -1,0 +1,51 @@
+[{"stream_name":"stderr","time":6.410754164,"data":"/usr/local/lib/python3.12/dist-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.410876636,"data":"  validate(nb)\n"}
+,{"stream_name":"stderr","time":7.255167725,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.255203707,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.255207639,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.255210717,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.902459699,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.902492716,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.902498325,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.902502716,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.873933305,"data":"train/test: (668665, 15) (286571, 14)\n"}
+,{"stream_name":"stdout","time":13.874005187,"data":"cats: ['Gender', 'City_Type', 'Current_Car_Type', 'Home_Charging_Possible', 'Subsidy_Available', 'Range_Anxiety_Level']\n"}
+,{"stream_name":"stderr","time":23.527840659,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/core.py:751: UserWarning: [13:15:58] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.\n"}
+,{"stream_name":"stderr","time":23.527905194,"data":"Potential solutions:\n"}
+,{"stream_name":"stderr","time":23.527917131,"data":"- Use a data structure that matches the device ordinal in the booster.\n"}
+,{"stream_name":"stderr","time":23.527921224,"data":"- Set the device for booster before call to inplace_predict.\n"}
+,{"stream_name":"stderr","time":23.52792499,"data":"\n"}
+,{"stream_name":"stderr","time":23.527928426,"data":"This warning will only be shown once.\n"}
+,{"stream_name":"stderr","time":23.527932114,"data":"\n"}
+,{"stream_name":"stderr","time":23.527935474,"data":"  return func(**kwargs)\n"}
+,{"stream_name":"stderr","time":23.527938914,"data":"\n"}
+,{"stream_name":"stderr","time":23.52794241,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/core.py:751: UserWarning: [13:15:58] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.\n"}
+,{"stream_name":"stderr","time":23.527946499,"data":"Potential solutions:\n"}
+,{"stream_name":"stderr","time":23.527949886000002,"data":"- Use a data structure that matches the device ordinal in the booster.\n"}
+,{"stream_name":"stderr","time":23.52795343,"data":"- Set the device for booster before call to inplace_predict.\n"}
+,{"stream_name":"stderr","time":23.527956868,"data":"\n"}
+,{"stream_name":"stderr","time":23.52796014,"data":"This warning will only be shown once.\n"}
+,{"stream_name":"stderr","time":23.527979704,"data":"\n"}
+,{"stream_name":"stderr","time":23.527982593,"data":"  return func(**kwargs)\n"}
+,{"stream_name":"stdout","time":23.74132015,"data":"seed 42 fold 0: AUC 0.940698 (best_iter 848)\n"}
+,{"stream_name":"stdout","time":32.123902416,"data":"seed 42 fold 1: AUC 0.941573 (best_iter 769)\n"}
+,{"stream_name":"stdout","time":42.220004675,"data":"seed 42 fold 2: AUC 0.942956 (best_iter 978)\n"}
+,{"stream_name":"stdout","time":50.575822451,"data":"seed 42 fold 3: AUC 0.942435 (best_iter 770)\n"}
+,{"stream_name":"stdout","time":59.404539221,"data":"seed 42 fold 4: AUC 0.941921 (best_iter 827)\n"}
+,{"stream_name":"stdout","time":67.703708121,"data":"seed 2026 fold 0: AUC 0.941463 (best_iter 758)\n"}
+,{"stream_name":"stdout","time":75.176666135,"data":"seed 2026 fold 1: AUC 0.941046 (best_iter 656)\n"}
+,{"stream_name":"stdout","time":84.028749369,"data":"seed 2026 fold 2: AUC 0.943350 (best_iter 822)\n"}
+,{"stream_name":"stdout","time":92.768672059,"data":"seed 2026 fold 3: AUC 0.941961 (best_iter 808)\n"}
+,{"stream_name":"stdout","time":101.46074464,"data":"seed 2026 fold 4: AUC 0.941821 (best_iter 801)\n"}
+,{"stream_name":"stdout","time":101.684690547,"data":"\n"}
+,{"stream_name":"stdout","time":101.684727819,"data":"OOF AUC = 0.942010\n"}
+,{"stream_name":"stdout","time":102.292078271,"data":"submission.csv ecrite\n"}
+,{"stream_name":"stderr","time":105.556439838,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":105.556479632,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":105.722911789,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":105.722943681,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":106.455806585,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":106.808490852,"data":"[NbConvertApp] Writing 6812 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":109.659940744,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":110.597105435,"data":"[NbConvertApp] Writing 291040 bytes to __results__.html\n"}
+]
